@@ -6,6 +6,8 @@
 
 ![预览](https://scdd.github.io/jinzhu-cifu-vue/preview.jpg)（图片直链：[scdd.github.io/jinzhu-cifu-vue/preview.jpg](https://scdd.github.io/jinzhu-cifu-vue/preview.jpg)）
 
+> 关键词：老虎机 · 水果机 · 街机 · 高仿真 · 复刻 · MAME · ROM 逆向 · slot machine · fruit machine · arcade · slot-machine game · emulation
+
 ## 游戏截图
 
 | 首次进入（欢迎语音） | 押满 8 注待机 |

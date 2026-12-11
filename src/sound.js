@@ -57,6 +57,7 @@ const URLS = {
   bet: U('audio/bet.wav'),           // 下注（AY 实录）
   double: U('audio/double.wav'),     // 比倍（AY 实录）
   stopDing: U('audio/stop_ding.wav'),   // 停灯「叮」（原机实录，0.28s）
+  welcome: U('audio/welcome.mp3'),      // 首次进入欢迎语（网页版新增，非原机行为）
   // 中央奖演出段的整段实录（原机 26.0–35.0s）。演出已改为逐灯步触发 playTick，
   // 这里保留仅供比对试听，不进预载列表（省 866KB）。
   centerCue: U('audio/center_cue.wav'),
@@ -364,6 +365,11 @@ export function stopLead(fade = 0.06) { stopSlot('lead', fade) }
  */
 export function playStopDing() {
   playKey('stopDing', { gain: 1, fadeIn: 0.002 })
+}
+
+/** 首次进入的欢迎语（网页版新增）：enterGame 解锁音频后播一次 */
+export function playWelcome() {
+  playKey('welcome', { gain: 0.9, fadeIn: 0.01 })
 }
 
 /**

@@ -5,7 +5,7 @@ import {
   unlock, startAttract, stopAttract, stopAllMusic, setMuted, setVolume, loadPrefs, getVolume, sfx,
   startSpin, stopSpin, startLead, stopLead, playResult, stopResult, getKeyDuration,
   startWin, stopWin, getDuration, ready as audioLoaded,
-  playStopDing, playTick, playOki, stopOkiBgm, isOkiBgmPlaying,
+  playStopDing, playTick, playOki, stopOkiBgm, isOkiBgmPlaying, playWelcome,
   DOUBLE_VOICE, cardVoice,
 } from './sound.js'
 import { buildPrizeShow, maskToCells, posToCell, ANNOUNCE } from './prizeShow.js'
@@ -310,6 +310,7 @@ function enterGame() {
   setMuted(muted.value)
   setVolume(volume.value)
   audioReady.value = true
+  playWelcome()                       // 首次进入欢迎语（每页一次，解锁后即播）
   audioLoaded().then(syncAttract)
 }
 function toggleMute() {

@@ -65,14 +65,6 @@ const URLS = {
   // 只有几帧停灯时刻差异），因此演出改播这段真机音频，playTick 仅保留节拍日志。
   centerShow: U('audio/center_show.wav'),
   // 8 个奖种各一段 MAME 自然奖局实录（停灯后 19.4s：演出 + 播报 + 中奖曲）
-  prize0: U('audio/prize/p0.wav'),
-  prize1: U('audio/prize/p1.wav'),
-  prize2: U('audio/prize/p2.wav'),
-  prize3: U('audio/prize/p3.wav'),
-  prize4: U('audio/prize/p4.wav'),
-  prize5: U('audio/prize/p5.wav'),
-  prize6: U('audio/prize/p6.wav'),
-  prize7: U('audio/prize/p7.wav'),
 }
 
 /*

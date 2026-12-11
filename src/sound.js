@@ -34,36 +34,45 @@
  *   - 8 个下注键音效完全相同
  */
 
+/* 资源基址：跟随部署路径（本地根路径与 GitHub Pages 子路径 /jinzhu-cifu-vue/ 均适配）。
+ * 不能写 '/audio/...' 绝对路径 —— Pages 子路径下会解析到域名根导致 404（无声问题）。 */
+const AUDIO_BASE = (() => {
+  let p = window.location.pathname
+  if (!p.endsWith('/')) p += '/'
+  return p
+})()
+const U = (rel) => AUDIO_BASE + rel
+
 const URLS = {
-  attract: '/audio/attract.wav',   // 演示曲（CREDIT=0 才播，不循环）
-  spin: '/audio/spin.wav',         // 跑灯曲 A（b1_s004）
-  spin2: '/audio/spin2.wav',       // 跑灯曲 B（b1_s003）
-  lead: '/audio/lead.wav',         // 停灯前导音（b3_s033）
-  winA: '/audio/win_a.wav',        // 中奖曲 1（b1_s002 22.37s）
-  winB: '/audio/win_b.wav',        // 中奖曲 2（b2_s001 21.83s）
-  winC: '/audio/win_c.wav',        // 中奖曲 3（b0_s001 19.20s）
-  winD: '/audio/win_d.wav',        // 中奖曲 4（b0_s002 19.20s）
-  winE: '/audio/win_e.wav',        // 中奖曲 5（b4_s001 25.35s）
-  coin: '/audio/coin.wav',         // 投币（AY 实录）
-  bet: '/audio/bet.wav',           // 下注（AY 实录）
-  double: '/audio/double.wav',     // 比倍（AY 实录）
-  stopDing: '/audio/stop_ding.wav',   // 停灯「叮」（原机实录，0.28s）
+  attract: U('audio/attract.wav'),   // 演示曲（CREDIT=0 才播，不循环）
+  spin: U('audio/spin.wav'),         // 跑灯曲 A（b1_s004）
+  spin2: U('audio/spin2.wav'),       // 跑灯曲 B（b1_s003）
+  lead: U('audio/lead.wav'),         // 停灯前导音（b3_s033）
+  winA: U('audio/win_a.wav'),        // 中奖曲 1（b1_s002 22.37s）
+  winB: U('audio/win_b.wav'),        // 中奖曲 2（b2_s001 21.83s）
+  winC: U('audio/win_c.wav'),        // 中奖曲 3（b0_s001 19.20s）
+  winD: U('audio/win_d.wav'),        // 中奖曲 4（b0_s002 19.20s）
+  winE: U('audio/win_e.wav'),        // 中奖曲 5（b4_s001 25.35s）
+  coin: U('audio/coin.wav'),         // 投币（AY 实录）
+  bet: U('audio/bet.wav'),           // 下注（AY 实录）
+  double: U('audio/double.wav'),     // 比倍（AY 实录）
+  stopDing: U('audio/stop_ding.wav'),   // 停灯「叮」（原机实录，0.28s）
   // 中央奖演出段的整段实录（原机 26.0–35.0s）。演出已改为逐灯步触发 playTick，
   // 这里保留仅供比对试听，不进预载列表（省 866KB）。
-  centerCue: '/audio/center_cue.wav',
+  centerCue: U('audio/center_cue.wav'),
   // 真机 MAME 录音 _show/s1.wav 的 31.70–40.20s：中央奖灯位演出全程。
   // 与逐灯步合成的 playTick 不同，这是声音板实际发出的音频（三局交叉相关 0.59–0.80，
   // 只有几帧停灯时刻差异），因此演出改播这段真机音频，playTick 仅保留节拍日志。
-  centerShow: '/audio/center_show.wav',
+  centerShow: U('audio/center_show.wav'),
   // 8 个奖种各一段 MAME 自然奖局实录（停灯后 19.4s：演出 + 播报 + 中奖曲）
-  prize0: '/audio/prize/p0.wav',
-  prize1: '/audio/prize/p1.wav',
-  prize2: '/audio/prize/p2.wav',
-  prize3: '/audio/prize/p3.wav',
-  prize4: '/audio/prize/p4.wav',
-  prize5: '/audio/prize/p5.wav',
-  prize6: '/audio/prize/p6.wav',
-  prize7: '/audio/prize/p7.wav',
+  prize0: U('audio/prize/p0.wav'),
+  prize1: U('audio/prize/p1.wav'),
+  prize2: U('audio/prize/p2.wav'),
+  prize3: U('audio/prize/p3.wav'),
+  prize4: U('audio/prize/p4.wav'),
+  prize5: U('audio/prize/p5.wav'),
+  prize6: U('audio/prize/p6.wav'),
+  prize7: U('audio/prize/p7.wav'),
 }
 
 /*
@@ -157,9 +166,9 @@ let volume = 0.85
 const current = {}
 
 function urlOf(key) {
-  if (key.startsWith('res_')) return `/audio/res/${key}.wav`
+  if (key.startsWith('res_')) return U(`audio/res/${key}.wav`)
   // OKI 芯片采样：键名 oki_AB 对应固件发送的采样号 0xAB（bank 3）
-  if (key.startsWith('oki_')) return `/audio/oki/${key.slice(4)}.wav`
+  if (key.startsWith('oki_')) return U(`audio/oki/${key.slice(4)}.wav`)
   return URLS[key] || null
 }
 

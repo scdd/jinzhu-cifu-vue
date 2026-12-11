@@ -6,6 +6,26 @@
 
 ![预览](./preview.png)
 
+## 游戏截图
+
+| 首次进入（欢迎语音） | 押满 8 注待机 |
+|---|---|
+| ![首次进入](./docs/screenshots/01-gate.jpg) | ![押满待机](./docs/screenshots/02-bet-idle.jpg) |
+
+| 跑灯滚动 | 双响炮（红带吞环） |
+|---|---|
+| ![跑灯滚动](./docs/screenshots/03-spinning.jpg) | ![双响炮](./docs/screenshots/04-cannon.jpg) |
+
+| 大三元（BAR+99+双星全中） | 天女散花（金猪格跳彩） |
+|---|---|
+| ![大三元](./docs/screenshots/05-combo3.jpg) | ![天女散花](./docs/screenshots/06-tiannv.jpg) |
+
+| 比倍（2~13 点，7 不出现） |
+|---|
+| ![比倍](./docs/screenshots/07-double.jpg) |
+
+> 截图由 [`tools/capture-screenshots.mjs`](./tools/capture-screenshots.mjs) 自动采集（Playwright 状态驱动，等演出帧进行到目标区间再截屏）。
+
 ---
 
 ## 目录

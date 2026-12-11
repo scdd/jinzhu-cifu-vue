@@ -42,3 +42,8 @@ _oki_match.json
 tests/*.png
 tests/z-*
 tests/*-snapshot/
+
+# 版权审慎：完整反汇编/反编译产物不入库（保留本地）
+_disasm_full.txt
+_jzcf.cpp
+_spaces.txt

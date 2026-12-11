@@ -1,5 +1,0 @@
-:maincpu :: xdata addrbits=65535
-:maincpu :: sfr addrbits=255
-:maincpu :: program addrbits=65535
-:maincpu :: idata addrbits=255
-:oki :: rom addrbits=262143

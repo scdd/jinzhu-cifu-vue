@@ -41,6 +41,12 @@
 
 ---
 
+## 线上试玩
+
+**https://scdd.github.io/jinzhu-cifu-vue/**（GitHub Pages，构建产物发布于 `gh-pages` 分支）
+
+---
+
 ## 快速开始
 
 ```bash

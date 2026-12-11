@@ -1,0 +1,44 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ---- 逆向/采集工件（体积大且含原始固件数据，不入库） ----
+_*/
+audio-src/
+tools/__pycache__/
+_dev*.txt
+_ports.txt
+_seg*.txt
+_tap*.txt
+_p*.txt
+_run_*.sh
+_sbuf
+_all_oki.json
+_oki_match.json
+*.log
+
+# 测试过程截图（保留 *.mjs 测试脚本）
+tests/*.png
+tests/z-*
+tests/*-snapshot/

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>金猪赐福 · 原版音效核对表</title>
+<style>
+  body{background:#14100c;color:#f2e6cf;font:14px/1.6 "Microsoft YaHei",sans-serif;margin:0;padding:24px}
+  h1{font-size:20px;margin:0 0 6px}
+  p.tip{color:#b9a888;margin:0 0 18px}
+  table{border-collapse:collapse;width:100%;max-width:980px;margin-bottom:26px}
+  th,td{border:1px solid #40352a;padding:8px 10px;text-align:left;vertical-align:middle}
+  th{background:#241c14;color:#d9c39a;font-weight:600}
+  td.k{color:#f6c65b;white-space:nowrap}
+  audio{height:30px;width:220px}
+  .note{color:#b9a888;font-size:12px}
+  .warn{color:#e08c5a}
+</style>
+</head>
+<body>
+<h1>原版音效核对表（从 jzcf_oki.bin 逐采样解码）</h1>
+<p class="tip">听到什么就写什么。左侧是网页版当前用的对应关系，若听到的不对，把「实际听到的」告诉我即可。</p>
+
+<h3>一、8 个图案的「停灯名称播报」</h3>
+<table>
+<tr><th style="width:90px">图案</th><th style="width:110px">下注键</th><th style="width:130px">采样</th><th style="width:250px">试听</th><th>机器转写（可能不准）</th></tr>
+<tr><td class="k">苹果</td><td>第 8 门</td><td>res_044</td><td><audio controls src="/audio/res/res_044.wav"></audio></td><td>苹果</td></tr>
+<tr><td class="k">橙子</td><td>第 7 门</td><td>res_045</td><td><audio controls src="/audio/res/res_045.wav"></audio></td><td>橘子 / 橙子</td></tr>
+<tr><td class="k">茄子</td><td>第 6 门</td><td>res_046</td><td><audio controls src="/audio/res/res_046.wav"></audio></td><td>柠檬 / 茄子 <span class="warn">（存疑）</span></td></tr>
+<tr><td class="k">铃铛</td><td>第 5 门</td><td>res_047</td><td><audio controls src="/audio/res/res_047.wav"></audio></td><td>叮咚 / 铃铛</td></tr>
+<tr><td class="k">西瓜</td><td>第 4 门</td><td>res_048</td><td><audio controls src="/audio/res/res_048.wav"></audio></td><td>西瓜 / 蜜瓜</td></tr>
+<tr><td class="k">星星</td><td>第 3 门</td><td>res_049</td><td><audio controls src="/audio/res/res_049.wav"></audio></td><td>星星（听作“双溪”）</td></tr>
+<tr><td class="k">海狮</td><td>第 2 门</td><td>res_050</td><td><audio controls src="/audio/res/res_050.wav"></audio></td><td>海狮（听作“99”）<span class="warn">（存疑）</span></td></tr>
+<tr><td class="k">BAR</td><td>第 1 门</td><td>res_051</td><td><audio controls src="/audio/res/res_051.wav"></audio></td><td>BAR（听作“爸”）</td></tr>
+</table>
+
+<h3>二、特殊奖 / 其它播报</h3>
+<table>
+<tr><th style="width:170px">内容</th><th style="width:130px">采样</th><th style="width:250px">试听</th><th>备注</th></tr>
+<tr><td class="k">通通有奖</td><td>res_043</td><td><audio controls src="/audio/res/res_043.wav"></audio></td><td>8 个奖圈之一</td></tr>
+<tr><td class="k">双响炮</td><td>b6_s005</td><td><audio controls src="/audio/res/res_b6_005.wav"></audio></td><td>8 个奖圈之一</td></tr>
+<tr><td class="k">大三元</td><td>b3_s025</td><td><audio controls src="/audio/res/res_b3_025.wav"></audio></td><td>8 个奖圈之一</td></tr>
+<tr><td class="k">天女散花</td><td>b3_s029</td><td><audio controls src="/audio/res/res_b3_029.wav"></audio></td><td>面板没有这个名字，可能是隐藏奖</td></tr>
+<tr><td class="k">欢迎光临</td><td>b3_s024</td><td><audio controls src="/audio/res/res_b3_024.wav"></audio></td><td>开机/待机用语</td></tr>
+</table>
+
+<h3>三、流程音乐（已确证）</h3>
+<table>
+<tr><th style="width:170px">用途</th><th style="width:130px">文件</th><th style="width:250px">试听</th><th>来源</th></tr>
+<tr><td class="k">跑灯曲</td><td>spin.wav</td><td><audio controls src="/audio/spin.wav"></audio></td><td>b1_s004（采样 5.16s，机台约 4.5s 掐断）</td></tr>
+<tr><td class="k">跑灯曲 B</td><td>spin2.wav</td><td><audio controls src="/audio/spin2.wav"></audio></td><td>b1_s003</td></tr>
+<tr><td class="k">停灯前导音</td><td>lead.wav</td><td><audio controls src="/audio/lead.wav"></audio></td><td>b3_s033，约 1.5s 反复触发</td></tr>
+<tr><td class="k">中奖曲 A</td><td>win_a.wav</td><td><audio controls src="/audio/win_a.wav"></audio></td><td>b1_s002（22.4s）</td></tr>
+<tr><td class="k">中奖曲 B</td><td>win_b.wav</td><td><audio controls src="/audio/win_b.wav"></audio></td><td>b2_s001</td></tr>
+<tr><td class="k">中奖曲 C</td><td>win_c.wav</td><td><audio controls src="/audio/win_c.wav"></audio></td><td>b0_s001</td></tr>
+<tr><td class="k">中奖曲 D</td><td>win_d.wav</td><td><audio controls src="/audio/win_d.wav"></audio></td><td>b0_s002</td></tr>
+<tr><td class="k">中奖曲 E</td><td>win_e.wav</td><td><audio controls src="/audio/win_e.wav"></audio></td><td>b4_s001</td></tr>
+<tr><td class="k">演示曲</td><td>attract.wav</td><td><audio controls src="/audio/attract.wav"></audio></td><td>b7_s001，仅 CREDIT=0 时播一遍</td></tr>
+</table>
+<p class="note">页面仅用于核对音效，不影响游戏本体。</p>
+</body>
+</html>

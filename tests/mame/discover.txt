@@ -1,0 +1,14 @@
+DEV :
+DEV :maincpu
+  SPACE sfr size=nil
+  SPACE idata size=nil
+  SPACE program size=nil
+  SPACE xdata size=nil
+DEV :nvram
+DEV :eeprom
+DEV :hopper
+DEV :mono
+DEV :ayfilt
+DEV :ay
+DEV :oki
+  SPACE rom size=nil

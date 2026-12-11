@@ -4,7 +4,7 @@
 所有玩法规则、灯效时序、音频采样都直接取自对固件（8051 MCU ROM）与真机实录的逆向分析，
 不臆造任何行为——每条规则都能在 [`ROM规则提取.md`](./ROM规则提取.md) 里找到固件地址级的出处。
 
-![预览](./preview.png)
+![预览](https://scdd.github.io/jinzhu-cifu-vue/preview.png)（图片直链：[scdd.github.io/jinzhu-cifu-vue/preview.png](https://scdd.github.io/jinzhu-cifu-vue/preview.png)）
 
 ## 游戏截图
 
